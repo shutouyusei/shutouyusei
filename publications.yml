@@ -1,0 +1,24 @@
+# Additions to the publication list that DBLP provides.
+# scripts/update_publications.py merges this file into README.md.
+#
+# An entry is matched to DBLP by its arXiv ID, or else by its title.
+# - Matched:   the fields here replace the ones from DBLP.
+# - Unmatched: the entry is listed as it is (needs title, authors and year).
+#
+# Fields: arxiv, title, authors, year, venue, paper, code, note, hide
+# `note` is dropped once DBLP lists the published version.
+# `hide: true` leaves a paper out.
+
+dblp_pid: 445/6313
+me: Yusei Shuto
+
+publications:
+  - arxiv: "2612.36421"
+    title: "SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ"
+    authors: [Yichen Wang, Yusei Shuto, Danilo Vasconcellos Vargas]
+    year: 2026
+
+  - arxiv: "2608.23983"
+    title: Sensorless strain-bounded grasping of fruit
+    code: https://github.com/shutouyusei/damage-safe-grasping
+    note: under review

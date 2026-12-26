@@ -1,89 +1,35 @@
-<div align="center">
+<h1>Yusei Shuto<br><a href="https://github.com/shutouyusei/tokotoko"><img align="top" src="assets/mint-walk.webp" width="100%" alt="Mint, the girl from Tokotoko, walks across the page, stops to wave, and walks on"></a></h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=2F80ED&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hi%2C+I'm+Yusei+Shuto+%F0%9F%91%8B;Robotics+%7C+Imitation+Learning+%7C+ML" alt="Typing SVG" />
+Master's student in the [LIS Lab](https://lis.inf.kyushu-u.ac.jp/), Kyushu University. I work on robust robot AI with imitation and reinforcement learning, and build small apps for research and study.<br>
+[Email](mailto:syutou.yusei.061@s.kyushu-u.ac.jp) &nbsp; [LinkedIn](https://www.linkedin.com/in/%E5%84%AA%E8%AA%A0-%E9%A6%96%E8%97%A4-41a4663bb/) &nbsp; [X](https://twitter.com/shutoyusei54982)
 
-<br>
+### Publications
 
-🎓 **M1 at Kyushu University, Japan**
+<!-- PUBLICATIONS:START -->
+<p><a href="https://arxiv.org/abs/2612.36421"><b>SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ</b></a><br>
+Yichen Wang, <b>Yusei Shuto</b>, Danilo Vasconcellos Vargas, arXiv, 2026 &nbsp; <a href="https://arxiv.org/abs/2612.36421">Paper</a></p>
 
-🤖 Researching robust robot AI through imitation & reinforcement learning
+<p><a href="https://arxiv.org/abs/2608.23983"><b>Sensorless strain-bounded grasping of fruit</b></a><br>
+<b>Yusei Shuto</b>, Danilo Vasconcellos Vargas, arXiv, 2026, under review &nbsp; <a href="https://arxiv.org/abs/2608.23983">Paper</a> &nbsp; <a href="https://github.com/shutouyusei/damage-safe-grasping">Code</a></p>
+<!-- PUBLICATIONS:END -->
 
-🔬 AGI / Robotics / Imitation Learning / Reinforcement Learning
+### Apps
 
-<br>
+<table>
+  <tr>
+    <td width="33%"><a href="https://github.com/shutouyusei/tokotoko"><img src="https://raw.githubusercontent.com/shutouyusei/tokotoko/main/docs/media/visit.webp" width="100%" alt="Mint walks onto the desktop at break time, peeks into the screen, then waves and leaves"></a></td>
+    <td width="33%"><a href="https://github.com/shutouyusei/english_reading"><img src="https://raw.githubusercontent.com/shutouyusei/english_reading/main/docs/images/demo.gif" width="100%" alt="Eigo running a TOEFL practice test"></a></td>
+    <td width="33%"><a href="https://shutouyusei.github.io/MathAtlas/"><img src="https://raw.githubusercontent.com/shutouyusei/MathAtlas/main/assets/study-workflow.png" width="100%" alt="MathAtlas: read the map first, ask AI when stuck"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Tokotoko</b><br>A tiny girl who walks onto your Mac desktop when it is time to stand up, and comes back if you keep typing.<br><a href="https://github.com/shutouyusei/tokotoko/releases/latest">Download</a> &nbsp; <a href="https://github.com/shutouyusei/tokotoko">Code</a></td>
+    <td valign="top"><b>Eigo</b><br>Offline practice for all four sections of the 2026 TOEFL iBT® format, on macOS and Linux.<br><a href="https://github.com/shutouyusei/english_reading">Code</a></td>
+    <td valign="top"><b>MathAtlas</b><br>Two-column LaTeX maps of 12 open math textbooks for applied researchers.<br><a href="https://shutouyusei.github.io/MathAtlas/">Website</a> &nbsp; <a href="https://github.com/shutouyusei/MathAtlas">Code</a></td>
+  </tr>
+</table>
 
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:syutou.yusei.061@s.kyushu-u.ac.jp)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%E5%84%AA%E8%AA%A0-%E9%A6%96%E8%97%A4-41a4663bb/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/shutoyusei54982)
-[![Lab](https://img.shields.io/badge/-Lab_Website-333?style=flat&logo=google-scholar&logoColor=white)](https://lis.inf.kyushu-u.ac.jp/)
+**jobboard** (private, in progress): GPU load and job queue on your phone, with a notification when a job finishes.
 
-</div>
+### Tools
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%">
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=shutouyusei&theme=flat&no-frame=true&no-bg=true&column=7" alt="GitHub Trophy">
-</a>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%">
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![ROS](https://img.shields.io/badge/-ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Neovim](https://img.shields.io/badge/-Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%">
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=shutouyusei&theme=default&hide_border=true)
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shutouyusei&theme=default)
-
-<p>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shutouyusei&theme=default" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shutouyusei&theme=default" />
-</p>
-
-<p>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shutouyusei&theme=default" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shutouyusei&theme=default&utcOffset=9" />
-</p>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%">
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shutouyusei/shutouyusei/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shutouyusei/shutouyusei/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/shutouyusei/shutouyusei/output/github-snake.svg" />
-</picture>
-
-</div>
+Python, PyTorch, ROS, MuJoCo, OpenCV, C++, Rust, Swift, TypeScript, FastAPI, LaTeX, Docker, Neovim, Lua, Claude Code

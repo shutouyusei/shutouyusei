@@ -1,0 +1,35 @@
+name: Update publications
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - publications.yml
+      - scripts/update_publications.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publications
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install "pyyaml>=6,<7"
+      - run: python scripts/update_publications.py
+      - name: Commit the new list
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update publications from DBLP" README.md
+          git push
